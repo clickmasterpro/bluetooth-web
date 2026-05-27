@@ -1,0 +1,6 @@
+{
+  "name": "Bluetooth Offline Encrypted Chat",
+  "description": "An offline, end-to-end encrypted messaging application that utilizes Web Bluetooth and secure Web Crypto Diffie-Hellman key exchange for peer-to-peer security.",
+  "requestFramePermissions": ["bluetooth"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
